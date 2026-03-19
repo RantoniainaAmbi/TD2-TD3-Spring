@@ -1,10 +1,10 @@
-package com.td2.td2spring;
+package com.td2.td3;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class Td2SpringApplicationTests {
+class Td3SpringApplicationTests {
 
     @Test
     void contextLoads() {
