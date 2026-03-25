@@ -1,4 +1,4 @@
-package com.td2.td2spring;
+package com.td2.td4;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
